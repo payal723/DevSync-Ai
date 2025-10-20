@@ -1,0 +1,62 @@
+[
+    {
+        "title": "Add user authentication middleware",
+        "author": "John Doe",
+        "date": "2024-01-20",
+        "summary": "Implemented JWT-based authentication middleware for protecting API routes. Added token validation and user context injection.",
+        "tags": [
+            "auth",
+            "middleware",
+            "security"
+        ],
+        "type": "commit"
+    },
+    {
+        "title": "Fix memory leak in WebSocket connections",
+        "author": "Jane Smith",
+        "date": "2024-01-19",
+        "summary": "Resolved memory leak caused by unclosed WebSocket connections. Added proper cleanup in disconnect handlers.",
+        "tags": [
+            "websocket",
+            "memory",
+            "bugfix"
+        ],
+        "type": "commit"
+    },
+    {
+        "title": "Implement Redis caching for user sessions",
+        "author": "Mike Johnson",
+        "date": "2024-01-18",
+        "summary": "Added Redis-based session caching to improve performance and enable horizontal scaling. Reduced database queries by 60%.",
+        "tags": [
+            "redis",
+            "caching",
+            "performance"
+        ],
+        "type": "commit"
+    },
+    {
+        "title": "Add comprehensive API documentation",
+        "author": "Sarah Wilson",
+        "date": "2024-01-17",
+        "summary": "Created detailed API documentation using OpenAPI 3.0 specification. Added examples and error response codes.",
+        "tags": [
+            "documentation",
+            "api",
+            "openapi"
+        ],
+        "type": "commit"
+    },
+    {
+        "title": "Implement rate limiting for API endpoints",
+        "author": "Alex Chen",
+        "date": "2024-01-16",
+        "summary": "Added rate limiting middleware to prevent API abuse. Configured different limits for authenticated and anonymous users.",
+        "tags": [
+            "rate-limiting",
+            "security",
+            "api"
+        ],
+        "type": "commit"
+    }
+]

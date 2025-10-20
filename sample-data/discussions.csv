@@ -1,0 +1,6 @@
+title,author,date,summary,tags,type
+Database Migration Strategy,Tech Lead,2024-01-15,"Discussed approach for migrating from PostgreSQL to MongoDB. Decided on gradual migration with dual-write pattern.","database;migration;mongodb",slack
+Frontend Framework Decision,UI Team,2024-01-14,"Evaluated React vs Vue vs Angular. Chose React for better ecosystem and team expertise.","frontend;react;framework",slack
+Security Audit Results,Security Team,2024-01-13,"Completed security audit. Found 3 medium-risk vulnerabilities. All have been patched.","security;audit;vulnerabilities",slack
+Performance Optimization Plan,Backend Team,2024-01-12,"Identified bottlenecks in API response times. Plan to implement caching and database indexing.","performance;optimization;api",slack
+Code Review Guidelines,Development Team,2024-01-11,"Established new code review guidelines. All PRs require 2 approvals and automated tests must pass.","code-review;guidelines;process",slack
